@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cinzel", Georgia, serif;
+  --font-sans: "Cormorant Garamond", Georgia, serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: #4C9A2A;
+    color: #FFFFFF;
+    font-size: 1.0625rem;
+    line-height: 1.6;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.parchment-surface {
+  background-color: #F6EEDB;
+  background-image:
+    radial-gradient(circle at 12% 18%, rgba(212, 175, 55, 0.12) 0%, transparent 45%),
+    radial-gradient(circle at 88% 82%, rgba(164, 134, 68, 0.12) 0%, transparent 50%),
+    linear-gradient(180deg, rgba(255, 252, 244, 0.45) 0%, rgba(235, 222, 192, 0.35) 100%);
+  border-color: rgba(201, 168, 92, 0.65);
+  box-shadow:
+    inset 0 0 32px rgba(176, 139, 68, 0.14),
+    0 12px 28px -12px rgba(15, 36, 8, 0.35);
+}
+
+.parchment-inset {
+  background-color: #FBF6E9;
+  border-color: rgba(186, 151, 77, 0.45);
+}
+
+.hanging-indent {
+  padding-left: 2rem;
+  text-indent: -2rem;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes sparkleFloat {
+  0%, 100% {
+    opacity: 0.45;
+    transform: translateY(0px) scale(0.95);
+  }
+  50% {
+    opacity: 0.95;
+    transform: translateY(-4px) scale(1.08);
+  }
+}
+
+.magic-sparkle {
+  animation: sparkleFloat 4.2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

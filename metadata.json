@@ -1,0 +1,6 @@
+{
+  "name": "Karya Ilmiah IX",
+  "description": "Panduan interaktif artikel ilmiah untuk siswa Kelas IX: peta konsep, jenis-jenis artikel ilmiah, kaidah bahasa baku EYD V, dan generator daftar pustaka APA 7, MLA 9, Chicago, Vancouver, dan IEEE.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
